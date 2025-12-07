@@ -1,0 +1,74 @@
+﻿<Window x:Class="Unik1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Unik1"
+        mc:Ignorable="d"
+        Title="MainWindow"
+        Height="450"
+        Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <TextBlock Text="Авторизация"
+                       FontSize="60"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Center"/>
+
+            <Button x:Name="BtBack"
+                    Width="100"
+                    Height="40"
+                    Content="Назад"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Left"
+                    Click="BtBack_Click"/>
+
+        </Grid>
+
+        <Grid Grid.Row="1">
+
+            <Label Content="Логин"
+                   FontSize="40"
+                   VerticalAlignment="Center"
+                   Margin="20 0 0 0"/>
+
+            <TextBox x:Name="TbLogin"
+                     Width="400"
+                     Height="60"/>
+
+        </Grid>
+
+        <Grid Grid.Row="2">
+
+            <Label Content="Пароль"
+                   FontSize="40"
+                   VerticalAlignment="Center"
+                   Margin="20 0 0 0"/>
+
+            <TextBox x:Name="TbPass"
+                     Width="400"
+                     Height="60"/>
+
+        </Grid>
+
+        <Grid Grid.Row="3">
+
+            <Button x:Name="BtOK"
+                    Content="OK"
+                    Width="200"
+                    Height="50"
+                    FontSize="30"
+                    Click="BtOK_Click"/>
+
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,92 @@
+﻿<Page x:Class="Unik1.MVVM.View.LoadREAD"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Unik1.MVVM.View"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="LoadREAD"
+      Background="White">
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+
+            <RowDefinition Height="100"/>
+            <RowDefinition/>
+
+        </Grid.RowDefinitions>
+
+
+        <Grid Grid.Row="0">
+
+            <TextBlock Text="Нагрузка"
+                       FontSize="60"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"/>
+
+        </Grid>
+
+
+        <Grid Grid.Row="1">
+
+            <ListView x:Name="LVLoad"
+                      d:ItemsSource="{d:SampleData ItemCount=5}">
+
+
+                <ListView.View>
+
+                    <GridView>
+
+                        <GridViewColumn Width="auto "
+                                        DisplayMemberBinding="{Binding Teachers.fio}">
+
+                            <GridViewColumn.Header>
+
+                                <Label Content="ФИО"/>
+
+                            </GridViewColumn.Header>
+
+                        </GridViewColumn>
+
+
+
+                        <GridViewColumn Width="auto"
+                                        DisplayMemberBinding="{Binding Predmet.predmet_name}">
+
+                            <GridViewColumn.Header>
+
+                                <Label Content="Предметы"/>
+
+                            </GridViewColumn.Header>
+
+                        </GridViewColumn>
+
+
+
+                        <GridViewColumn Width="auto"
+                                        DisplayMemberBinding="{Binding Predmet.hourse}">
+
+                            <GridViewColumn.Header>
+
+                                <Label Content="Объем часов"/>
+
+                            </GridViewColumn.Header>
+
+                        </GridViewColumn>
+
+                    </GridView>
+
+                </ListView.View>
+
+            </ListView>
+
+        </Grid>
+
+        <Frame x:Name="MainFrame"
+               Grid.Row="1"
+               NavigationUIVisibility="Hidden"/>
+
+    </Grid>
+</Page>

@@ -1,0 +1,61 @@
+﻿<Window x:Class="Unik1.Windows.UserWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Unik1.Windows"
+        mc:Ignorable="d"
+        Title="UserWindow"
+        Height="450"
+        Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition/>
+            <RowDefinition Height="60"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+
+            <TextBlock Text="Учитель"
+                       FontSize="50"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Center"/>
+
+            <Button x:Name="BtPrepod"
+                    Content="Преподаватели"
+                    HorizontalAlignment="Right"
+                    Margin="0 30 0 0"
+                    Width="120"
+                    FontSize="15"
+                    Height="25"
+                    Click="BtPrepod_Click"/>
+
+            <Button x:Name="BtLoad"
+                    Content="Нагрузка"
+                    HorizontalAlignment="Right"
+                    Margin="0 -30 0 0"
+                    Width="80"
+                    FontSize="15"
+                    Height="25"
+                    Click="BtLoad_Click"/>
+
+            <Button x:Name="BtBack"
+                    Content="Назад"
+                    HorizontalAlignment="Left"
+                    Width="100"
+                    Margin="10 0 0 0"
+                    Height="40"
+                    FontSize="20"
+                    Click="BtBack_Click"/>
+
+        </Grid>
+
+        <Frame x:Name="MainFrame"
+               Grid.Row="1"
+               NavigationUIVisibility="Hidden"/>
+
+    </Grid>
+</Window>

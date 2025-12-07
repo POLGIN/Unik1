@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ae9b93958c1d4089a6c9d787c583d8e4" Name="Diagram1" ZoomLevel="64">
+        <EntityTypeShape EntityType="unik1Model.Admin" Width="1.5" PointX="5.25" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.AuthorizationUser" Width="1.5" PointX="3" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.Categories" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.Cicle" Width="1.5" PointX="6" PointY="8.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.Load" Width="1.5" PointX="10.5" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.Predmet" Width="1.5" PointX="8.25" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.Roles" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.sysdiagrams" Width="1.5" PointX="0.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.Teachers" Width="1.5" PointX="8.25" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="unik1Model.Логи" Width="1.5" PointX="2.75" PointY="7.5" IsExpanded="true" />
+        <AssociationConnector Association="unik1Model.FK_Admin_AuthorizationUser" ManuallyRouted="false" />
+        <AssociationConnector Association="unik1Model.FK_AuthorizationUser_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="unik1Model.FK_Teachers_AuthorizationUser" ManuallyRouted="false" />
+        <AssociationConnector Association="unik1Model.FK_Teachers_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="unik1Model.FK_Predmet_Cicle" ManuallyRouted="false" />
+        <AssociationConnector Association="unik1Model.FK_Load_Predmet" ManuallyRouted="false" />
+        <AssociationConnector Association="unik1Model.FK_Load_Teachers" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
