@@ -73,7 +73,8 @@ namespace Unik1.MVVM.View
                 MessageBox.Show("Great");
                 NavigationService.Refresh();
                 RegistrationCompleted = true;
-
+                StartWindow startWindow = new StartWindow();
+                startWindow.Show();
 
             }
             catch (Exception ex)
